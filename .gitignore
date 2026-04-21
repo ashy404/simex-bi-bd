@@ -1,0 +1,10 @@
+# Logs
+*.log
+volumes/**/*.log
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+
+# Driver (se descarga automáticamente)
+postgresql-42.7.1.jarvolumes/
